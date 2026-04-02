@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python:*)",
+      "Bash(PYTHONPATH=\"/mnt/d/研究生/科研/已有成果/英文/Nat.Comm/2_Submit/fig\" MPLBACKEND=Agg python:*)"
+    ]
+  }
+}
